@@ -1,0 +1,6 @@
+{
+  "name": "Pose Coach",
+  "description": "Soft aesthetic pose camera companion with multi-facet pose library, live photo/outline overlays, MediaPipe real-time pose matching, photographer framing guides, 3-6 shot photo booth, Instagram carousel maker, and creations gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

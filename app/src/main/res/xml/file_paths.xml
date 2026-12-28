@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="creations" path="creations/" />
+    <files-path name="custom_poses" path="custom_poses/" />
+    <cache-path name="captures" path="captures/" />
+    <cache-path name="share_cache" path="share/" />
+</paths>

@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Pose Coach</string>
+
+    <!-- Permissions & Camera -->
+    <string name="camera_permission_title">Find Your Pose</string>
+    <string name="camera_permission_subtitle">Pose Coach overlays reference photos, live silhouettes, and real-time MediaPipe pose matching right over your camera.</string>
+    <string name="camera_permission_grant">Enable Camera</string>
+    <string name="camera_permission_denied_hint">Camera access was declined. You can still browse the Pose Library or enable camera access anytime in Settings.</string>
+    <string name="camera_open_settings">Open Settings</string>
+    <string name="camera_browse_library">Browse Pose Library</string>
+
+    <!-- Top Bar & Camera Controls -->
+    <string name="cd_flash_mode">Toggle flash mode</string>
+    <string name="cd_grid_mode">Cycle composition grid</string>
+    <string name="cd_timer_mode">Cycle self-timer</string>
+    <string name="cd_aspect_ratio">Switch aspect ratio</string>
+    <string name="cd_camera_settings">Camera studio settings</string>
+    <string name="cd_switch_camera">Switch front or rear camera</string>
+    <string name="cd_shutter_button">Take photo</string>
+    <string name="cd_open_pose_library">Open pose library</string>
+    <string name="cd_quick_import">Import photo reference</string>
+    <string name="cd_exposure_toggle">Toggle exposure control</string>
+
+    <!-- Overlay Controls -->
+    <string name="overlay_opacity_label">Opacity</string>
+    <string name="overlay_locked">Guide Locked</string>
+    <string name="overlay_unlocked">Pinch, drag or rotate guide</string>
+    <string name="cd_overlay_mirror">Mirror reference horizontally</string>
+    <string name="cd_overlay_lock">Lock or unlock pose guide</string>
+    <string name="cd_overlay_peek">Temporarily hide reference</string>
+    <string name="cd_overlay_reset">Reset guide position and size</string>
+    <string name="cd_overlay_clear">Remove active overlay</string>
+    <string name="cd_toggle_tip">Show or hide pose direction tip</string>
+
+    <!-- Pose Library -->
+    <string name="library_title">Pose Library</string>
+    <string name="library_subtitle">12 photo looks &amp; framing guides • On-device</string>
+    <string name="library_search_hint">Search poses, moods, angles…</string>
+    <string name="library_import_gallery">Add Photos</string>
+    <string name="library_import_link">From Link</string>
+    <string name="library_popular_strip_title">Popular Photo Looks</string>
+    <string name="library_all_poses_title">Browse Collection</string>
+    <string name="library_empty_favorites">No favorites yet. Tap the heart on any pose to pin it here for quick shoots.</string>
+    <string name="library_empty_imports">No custom references yet. Import photos from your gallery or paste a Pinterest link.</string>
+    <string name="library_empty_search">No poses matched your filter. Try another category or switch to All.</string>
+    <string name="library_use_pose">Use as Live Overlay</string>
+    <string name="library_preview_tip_title">Posing &amp; Framing Cue</string>
+    <string name="cd_close_library">Close pose library</string>
+    <string name="cd_favorite_pose">Toggle favorite</string>
+    <string name="cd_delete_custom_pose">Delete imported pose</string>
+    <string name="cd_quick_apply_pose">Apply pose immediately</string>
+    <string name="cd_close_preview">Close pose preview</string>
+    <string name="cd_prev_pose">Previous pose</string>
+    <string name="cd_next_pose">Next pose</string>
+
+    <!-- Link Import Dialog -->
+    <string name="import_link_title">Import from Pinterest or URL</string>
+    <string name="import_link_subtitle">Paste a Pinterest pin URL or direct image link to preview and save locally on your device.</string>
+    <string name="import_link_url_label">Image or Pinterest URL</string>
+    <string name="import_link_title_label">Pose label (optional)</string>
+    <string name="import_link_action">Import &amp; Use</string>
+    <string name="import_link_cancel">Cancel</string>
+    <string name="import_link_loading">Fetching image…</string>
+
+    <!-- Post-Shot Review -->
+    <string name="review_title">Clean Capture</string>
+    <string name="review_subtitle">Overlay removed • Ready to save</string>
+    <string name="review_retake">Retake</string>
+    <string name="review_save">Save Photo</string>
+    <string name="review_saved">Saved to Gallery</string>
+    <string name="review_compare_hold">Compare Pose</string>
+    <string name="cd_review_captured_photo">Captured clean photograph</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Studio Settings</string>
+    <string name="settings_selfie_mirror_title">Mirror Front Camera Captures</string>
+    <string name="settings_selfie_mirror_desc">Save front-facing photos mirrored to match your live viewfinder alignment.</string>
+    <string name="settings_default_opacity_title">Default Overlay Opacity</string>
+    <string name="settings_haptics_title">Tactile Haptic Feedback</string>
+    <string name="settings_haptics_desc">Subtle vibration on shutter release, lock toggle, and zoom snaps.</string>
+    <string name="settings_privacy_title">100% On-Device Privacy</string>
+    <string name="settings_privacy_desc">Your reference photos and captures stay exclusively on your phone. No account, no cloud upload, no tracking.</string>
+    <string name="settings_shots_saved">Clean shots saved: %1$d</string>
+</resources>
